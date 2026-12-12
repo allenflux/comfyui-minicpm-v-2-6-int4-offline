@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-minicpm-v-2-6-int4-offline"
 description = "Offline-ready, memory-guarded repackaging of ComfyUI_MiniCPM-V-2_6-int4 with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
-version = "1.0.1"
+version = "1.0.2"
 license = { file = "LICENSE" }
 dependencies = []
 
