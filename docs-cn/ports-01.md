@@ -1,4 +1,4 @@
-# ComfyUI\_MiniCPM-V-2\_6-int4 · 接线图册
+# MiniCPM-V 2.6 INT4 · 接线图册
 
 [返回节点索引](../README.md#catalog)
 
@@ -15,15 +15,7 @@
 
 工作流标识 `DisplayText`　·　菜单 `Comfyui_MiniCPM-V-4_5`
 
-```mermaid
-flowchart LR
-    N["Display Text"]
-    A["text · STRING"] -->|必填| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Display Text · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -38,17 +30,7 @@ flowchart LR
 
 工作流标识 `MiniCPM_VQA`　·　菜单 `Comfyui_MiniCPM-V-4_5`
 
-```mermaid
-flowchart LR
-    N["MiniCPM VQA"]
-    A["keep_model_loaded · BOOLEAN<br/>max_new_tokens · INT<br/>model · COMBO<br/>repetition_penalty · FLOAT<br/>另有 7 项"] -->|必填| N
-    B["source_image_1st · IMAGE<br/>source_image_2nd · IMAGE<br/>source_image_3rd · IMAGE<br/>source_video · VIDEO"] -->|可选| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniCPM VQA · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,17 +57,7 @@ flowchart LR
 
 工作流标识 `MiniCPM_VQA_Polished`　·　菜单 `Comfyui_MiniCPM-V-4_5`
 
-```mermaid
-flowchart LR
-    N["MiniCPM VQA Polished"]
-    A["keep_model_loaded · BOOLEAN<br/>max_new_tokens · INT<br/>model · COMBO<br/>repetition_penalty · FLOAT<br/>另有 7 项"] -->|必填| N
-    B["source_image · IMAGE<br/>source_video · VIDEO"] -->|可选| N
-    N -->|输出| Z["STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![MiniCPM VQA Polished · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -110,15 +82,7 @@ flowchart LR
 
 工作流标识 `MultipleImagesInput`　·　菜单 `Comfyui_MiniCPM-V-4_5`
 
-```mermaid
-flowchart LR
-    N["Multiple Images Input"]
-    A["image_1 · IMAGE<br/>image_2 · IMAGE<br/>inputcount · INT"] -->|必填| N
-    N -->|输出| Z["images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Multiple Images Input · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
